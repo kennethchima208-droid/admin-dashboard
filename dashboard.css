@@ -249,4 +249,9 @@ footer {
     .navbar-expand .navbar-nav .dropdown-menu{
         box-shadow: 0.1rem .2rem rgba(0,0,0, .05);
     }
+
 }
+
+.list-inline-item{
+      item: space-between;
+      
