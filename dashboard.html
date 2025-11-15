@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+    <div class="wrapper">
+        <aside id="sidebar">
+            <div class="d-flex">
+                <button id="toggle-btn" type="button">
+                    <!-- <i class='bx  bx-grid'    ></i>         -->
+                    <i class="fa-solid fa-grip"></i>
+                </button>
+                <div class="sidebar-logo">
+                    <a href="#">paycesar</a>
+                </div>
+            </div>
+            <ul class="sidebar-nav">
+                <li class="sidebar-item">
+                    <a href="" class="sidebar-link">
+                        <i class='bx  bx-user'    ></i> 
+                        <span>Profile</span>
+                    </a>
+                </li>
+            
+                <li class="sidebar-item">
+                    <a href="" class="sidebar-link">
+                        <i class='bx  bx-list-ul'    ></i>  
+                        <span>Task</span>
+                    </a>
+                </li>
+
+                <li class="sidebar-item">
+                    <a href="" class="sidebar-link has-dropdown collapsed"  data-bs-toggle="collapse" data-bs-target="#auth" 
+                    aria-expanded="false" aria-controls="auth">
+                   <!-- <i class='bx  bx-shield' ></i>  -->
+                    <i class="fa-solid fa-shield-halved"></i>
+                   <span>auth</span>
+                  </a>
+                  <ul id="auth" class="sidebar-dropdown list-unstyled collapse" data-bs-parent="#sidebar" >
+
+                    <li class="sidebar-item">
+                        <a href="#" class="sidebar-link">login</a>
+                    </li>
+                    <li class="sidebar-item">
+                        <a href="#" class="sidebar-link">Register</a>
+                    </li>
+                  </ul>
+                </li>
+
+            <li class="sidebar-item">
+                <a href="#" class="sidebar-link  has-dropdown collapsed" data-bs-toggle="collapse" data-bs-target="#multi" 
+                    aria-expanded="false" aria-controls="multi">
+                    <i class='bx  bx-layout'    ></i> 
+                    <span>multi-level</span>
+                </a>
+
+                <ul id="multi" class="sidebar-dropdown list-unstyled collapse" data-bs-parent="#sidebar">
+                    <li class="sidebar-item">
+                    <a href="#" class="sidebar-link  has-dropdown collapsed" data-bs-toggle="collapse" data-bs-target="#multi-two" 
+                    aria-expanded="false" aria-controls="multi-two">
+                   Two links
+                </a>
+                <ul id="multi-two" class="sidebar-dropdown list-unstyled collapse"> 
+                    <li class="sidebar-item">
+                        <a href="" class="sidebar-link">link 1</a>
+                     </li>
+                     <li class="sidebar-item">
+                        <a href="" class="sidebar-link">link 2</a>
+                    </li>
+                </ul> 
+
+
+            </li>
+                </ul>
+            </li>
+             <li class="sidebar-item">
+                    <a href="" class="sidebar-link">
+                        <!-- <i class='bx  bx-message-notification'    ></i>   -->
+                         <i class="fa-solid fa-bell"></i>
+                        <span>Notification</span>
+                    </a>
+                </li> <li class="sidebar-item">
+                    <a href="" class="sidebar-link">
+                        <i class='bx  bx-cog'    ></i>  
+                        <span>Settings</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="sidebar-footer">
+                <a href="" class="sidebar-link">
+                    <!-- <i class='bx  bx-arrow-out-left-square-half'  ></i>  -->
+                 <i class="fa-solid fa-arrow-right-from-bracket"></i>   
+                    <span>Logout</span>
+                </a>
+            </div>
+
+        </aside>
+        <div class="main">
+            <nav class="navbar navbar-expand px-4 py-3">
+                <form action="#" class="d-none d-sm-inline-block">
+                    <div class="input-group input-group-navbar">
+                        <input type="text" class="form-control border-0 rounded-0" placeholder="search..">
+                        <button class="btn border-0 rounded-0" type="button"></button>
+                        search
+                    </div>
+                </form>
+                <div class="navbar-collapse collapse">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-icon pe-md-0" data-bs-toggle="dropdown">
+                                <img src="user.jpg" class="avatar img-fluid" alt="">
+                            </a>
+                            <div class="dropdown-menu dropdown-menu-end rounded">
+                                <a href="#" class="dropdown-item">
+                                    <i class="fa-solid fa-alarm-clock"></i>
+                                    <span>Analytics</span>
+                                </a>
+                                 <a href="#" class="dropdown-item">
+                                    <i class="fa-solid fa-cog"></i>
+                                    <span>Settings</span>
+                                </a>
+                            
+                            
+                               
+
+                                <div class="dropdown-divider"></div>
+                                <a href="#" class="dropdown-item">
+                                    <i class="fa-solid fa-question-circle"></i>
+                                    <span>Analytics</span>
+                                </a>
+                                
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            <main class="content px-3 py-4">
+                <div class="container-fluid">
+                    <div class="mb-3">
+                        <h3 class="fw-bold fs-4 mb-3">dashboard</h3>
+                        <div class="row">
+                            <div class="col-12 col-md-4">
+                                <div class="card border-0">
+                                <div class="card-body py-4">
+                                    <h5 class="mb-2 fw-bold">
+                                        members progress
+                                    </h5>
+                                    <p class="mb-2 fw-bold">
+                                        &#8358;3,500
+                                    </p>
+                                    <div class="mb-0">
+                                        <span class="badge text-success me-2">
+                                            +10%
+                                        </span>
+                                        <span class="fw-bold">
+                                            since last year
+                                        </span>
+                                    </div>
+                                </div>
+
+                                </div>
+                            </div>
+                            
+                            <div class="col-12 col-md-4">
+                                <div class="card border-0">
+                                <div class="card-body py-4">
+                                    <h5 class="mb-2 fw-bold">
+                                        members progress
+                                    </h5>
+                                    <p class="mb-2 fw-bold">
+                                        &#8358;3,500
+                                    </p>
+                                    <div class="mb-0">
+                                        <span class="badge text-success me-2">
+                                            +10%
+                                        </span>
+                                        <span class="fw-bold">
+                                            since last year
+                                        </span>
+                                    </div>
+                                </div>
+
+                                </div>
+                            </div>
+                            
+                            <div class="col-12 col-md-4">
+                                <div class="card border-0">
+                                <div class="card-body py-4">
+                                    <h5 class="mb-2 fw-bold">
+                                        members progress
+                                    </h5>
+                                    <p class="mb-2 fw-bold">
+                                        &#8358;3,500
+                                    </p>
+                                    <div class="mb-0">
+                                        <span class="badge text-success me-2">
+                                            +10%
+                                        </span>
+                                        <span class="fw-bold">
+                                            since last year
+                                        </span>
+                                    </div>
+                                </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- <h3 class="fw-bold fs-4 my-3">Avg. Agent Earnings</h3>
+                        <div class="row">
+                            <div class="col-12">
+                                <table class="table table-striped">
+  <thead>
+    <tr class="highlight">
+      <th scope="col">#</th>
+      <th scope="col">First</th>
+      <th scope="col">Last</th>
+      <th scope="col">Handle</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td>Mark</td>
+      <td>Otto</td>
+      <td>@mdo</td>
+    </tr>
+    <tr>
+      <th scope="row">2</th>
+      <td>Jacob</td>
+      <td>Thornton</td>
+      <td>@fat</td>
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td>John</td>
+      <td>Doe</td>
+      <td>@social</td>
+    </tr>
+  </tbody>
+</table>
+                          <!-- </div> -->
+                        <!-- </div> -->
+
+                    </div>
+                </div>
+            </main>
+
+            <footer class="footer">
+                <div class="container-fluid">
+                    <div class="row text-body-secondary">
+                        <div class="col-6 text-start">
+                            <a href="#" class="text-body-secondary">
+                                <strong>dashboard</strong>
+                            </a>
+                        </div>
+                        <div class="col-6 text-end text-body-secondary d-none d-md-block">
+                            <ul class="list-inline mb-0">
+                                <li class="list-inline-item">
+                                    <a href="#" class="text-body-secondary">Contact</a>
+                                </li>
+                                 <li class="list-inline-item">
+                                    <a href="#" class="text-body-secondary">About us</a>
+                                </li>
+                                 <li class="list-inline-item">
+                                    <a href="#" class="text-body-secondary">terms and conditions</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+    <script src="dashboard.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
